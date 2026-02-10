@@ -104,7 +104,7 @@ void sendSMS(String message) {
   delay(500);
 
   // REPLACE WITH YOUR NUMBER
-  gsmSerial.println("AT+CMGS=\"+639163357310\"\r"); 
+  gsmSerial.println("AT+CMGS=\"+[000][number]\"\r"); 
   delay(500);
   
   // FIX: Send the actual 'message' argument passed to the function
